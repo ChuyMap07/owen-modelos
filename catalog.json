@@ -1,5 +1,5 @@
 {
- "catalog_version": 6,
+ "catalog_version": 7,
  "runtime": {
   "name": "llama.cpp (llama-server)",
   "license": "MIT",
@@ -14,19 +14,19 @@
    "linux-arm64": "bin-ubuntu-arm64\\.(tar\\.gz|zip)$"
   }
  },
- "default_model": "owen-1.7b-v6",
+ "default_model": "owen-1.7b-v7",
  "models": [
   {
-   "id": "owen-1.7b-v6",
-   "name": "Owen 1.7B v6 — especializado en QGIS (recomendado)",
-   "url": "https://github.com/ChuyMap07/owen-modelos/releases/download/modelo-v6/owen-1.7b-v6-Q4_K_M.gguf",
-   "file": "owen-1.7b-v6-Q4_K_M.gguf",
-   "sha256": "d76ea6d368cc9ddfbeaa48fc689e7883f4169318c82f244a6aa1580596d9c443",
+   "id": "owen-1.7b-v7",
+   "name": "Owen 1.7B v7 — especializado en QGIS (recomendado)",
+   "url": "https://github.com/ChuyMap07/owen-modelos/releases/download/modelo-v7/owen-1.7b-v7-Q4_K_M.gguf",
+   "file": "owen-1.7b-v7-Q4_K_M.gguf",
+   "sha256": "6e917633d794d31315dfb72e778a4b01335e7717ec69f3603305c2a5ae070526",
    "size_gb": 1.11,
    "ram_gb": 6,
    "ctx": 8192,
    "license": "Apache-2.0",
-   "desc": "Continuación de la v5 (español, inglés, portugués y francés) que suma descargas de INEGI, estaciones del SMN, climas y cartas geológicas del SGM: en la prueba, 91% de herramientas correctas (v5: 79%)."
+   "desc": "Continuación de la v6 (español, inglés, portugués y francés) que suma paletas de Wada, revisor cartográfico y modo clase, cartografía de otros países, estados y municipios de INEGI y el MDE del CEM, sin olvidar lo anterior: en la prueba, 89% de herramientas y 82% de argumentos correctos (v6 en la misma prueba: 86% y 77%)."
   },
   {
    "id": "qwen3-0.6b",
