@@ -26,7 +26,7 @@
    "ram_gb": 6,
    "ctx": 8192,
    "license": "Apache-2.0",
-   "desc": "Continuación de la v10 que suma verificar resultados, tendencias de NDVI y láminas de comparación, sin olvidar lo anterior: en la prueba, 95% de herramientas y 91% de argumentos correctos (v10 en la misma prueba: 71% y 54%).",
+   "desc": "Continuación de la v10 que suma verificar resultados, tendencias de NDVI y láminas de comparación, y repasa lo anterior: en la prueba, 95% de herramientas y 91% de argumentos correctos (v10 en la misma prueba: 71% y 54%).",
    "tool_api": 2,
    "min_plugin": "2.46.0"
   },
