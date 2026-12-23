@@ -1,5 +1,5 @@
 {
- "catalog_version": 10,
+ "catalog_version": 11,
  "runtime": {
   "name": "llama.cpp (llama-server)",
   "license": "MIT",
@@ -14,11 +14,25 @@
    "linux-arm64": "bin-ubuntu-arm64\\.(tar\\.gz|zip)$"
   }
  },
- "default_model": "owen-1.7b-v10",
+ "default_model": "owen-1.7b-v11",
  "models": [
   {
+   "id": "owen-1.7b-v11",
+   "name": "Owen 1.7B v11 — especializado en QGIS (recomendado)",
+   "url": "https://github.com/ChuyMap07/owen-modelos/releases/download/modelo-v11/owen-1.7b-v11-Q4_K_M.gguf",
+   "file": "owen-1.7b-v11-Q4_K_M.gguf",
+   "sha256": "3cf54d203ead09b3ce4ea289236c7fb98aa10b85891d4ae22a5e30a74eafe89e",
+   "size_gb": 1.11,
+   "ram_gb": 6,
+   "ctx": 8192,
+   "license": "Apache-2.0",
+   "desc": "Continuación de la v10 que suma verificar resultados, tendencias de NDVI y láminas de comparación, sin olvidar lo anterior: en la prueba, 95% de herramientas y 91% de argumentos correctos (v10 en la misma prueba: 71% y 54%).",
+   "tool_api": 2,
+   "min_plugin": "2.46.0"
+  },
+  {
    "id": "owen-1.7b-v10",
-   "name": "Owen 1.7B v10 — especializado en QGIS (recomendado)",
+   "name": "Owen 1.7B v10 — especializado en QGIS",
    "url": "https://github.com/ChuyMap07/owen-modelos/releases/download/modelo-v10/owen-1.7b-v10-Q4_K_M.gguf",
    "file": "owen-1.7b-v10-Q4_K_M.gguf",
    "sha256": "d54541319a87af9a15f27edb9eaca50c2f5047a594af800ad033e16ef07cdda9",
@@ -29,20 +43,6 @@
    "desc": "Continuación de la v9 que suma PostGIS, Excel y CSV, revisar uniones de tablas, peligros de CENAPRED y atlas municipal, hojas de Costa Rica y Guatemala y paquetes para QField; repasa más lo anterior: en la prueba de olvido, 91% en lo que ya sabía (v9: 75%).",
    "tool_api": 2,
    "min_plugin": "2.45.0"
-  },
-  {
-   "id": "owen-1.7b-v9",
-   "name": "Owen 1.7B v9 — especializado en QGIS",
-   "url": "https://github.com/ChuyMap07/owen-modelos/releases/download/modelo-v9/owen-1.7b-v9-Q4_K_M.gguf",
-   "file": "owen-1.7b-v9-Q4_K_M.gguf",
-   "sha256": "05a24b18bd961d688e8d9f064dd3a81b8e6db5b3acda89f3838cadd159220cdb",
-   "size_gb": 1.11,
-   "ram_gb": 6,
-   "ctx": 8192,
-   "license": "Apache-2.0",
-   "desc": "Continuación de la v8 que suma datos de campo (QField), riqueza de especies, georreferenciar imágenes, WorldClim y CHIRPS, datos abiertos del mundo y el segundo lote de herramientas, sin olvidar lo anterior: en la prueba, 93% de herramientas y 90% de argumentos correctos (v8 en la misma prueba: 61% y 43%).",
-   "tool_api": 2,
-   "min_plugin": "2.44.0"
   },
   {
    "id": "qwen3-0.6b",
